@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="data:," />
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <header class="bg-blue-600 text-white p-4 text-center text-2xl font-bold">
+    📚 Book Store
+  </header>
+
+  <main class="p-6 max-w-3xl mx-auto">
+    <!-- Add Book Form -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold mb-2">Add a New Book</h2>
+      <form id="book-form" class="space-y-4">
+        <input type="text" id="title" placeholder="Title" class="w-full p-2 border rounded" required />
+        <input type="text" id="author" placeholder="Author" class="w-full p-2 border rounded" required />
+        <div class="flex gap-4">
+          <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+            Add Book
+          </button>
+          <button type="button" id="clear-storage" class="bg-gray-600 text-white px-4 py-2 rounded hover:bg-gray-700">
+            Reset Local Storage
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Book List -->
+    <section id="books-container" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <!-- Books will appear here -->
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
